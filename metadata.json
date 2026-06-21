@@ -1,0 +1,6 @@
+{
+  "name": "Premium Tissue Care Landing Page",
+  "description": "An agency-quality modern landing page for a premium tissue and hygiene care brand, featuring scroll-pinned product showcases, category filters, and elegant animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
